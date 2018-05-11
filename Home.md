@@ -1,0 +1,2 @@
+# Project Overview
+The goal of this project was to take a locally stored and formatted bitmap on my computer and then display this bitmap on a screen controlled by a separate micro-controller. For this a limited amount of hardware was used -- that being an Arduino Uno, an HC-06 Bluetooth chip and a small 64x48 pixel OLED screen -- and a basic Processing 3 sketch to send the bitmap data to the micro-controller.
